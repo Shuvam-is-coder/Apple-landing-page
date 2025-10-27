@@ -1,0 +1,460 @@
+@font-face {
+    font-family: sfsemi;
+    src: url(./sf-pro-display_semibold.woff2);
+}
+
+@font-face {
+    font-family: sfreg;
+    src: url(./sf-pro-text_regular.woff2);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    font-family: sfreg;
+}
+
+/* Nav bar */
+
+#nav {
+    height: 6vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+    position: fixed;
+    backdrop-filter: blur(7px);
+    -webkit-backdrop-filter: blur(8px);
+}
+
+#nav a {
+    color: #404040;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 100;
+}
+
+/* Diwali offer page */
+
+#diw-offer {
+    height: 85vh;
+    width: 100%;
+    padding-top: 400px;
+    display: flex;
+    justify-content: center;
+}
+
+#diw-offer h1,
+h3 {
+    text-align: center;
+}
+
+#diw-offer a {
+    text-decoration: none;
+}
+
+#diw-offer h1 {
+    font-size: 64px;
+    color: #101010f4;
+}
+
+#diw-offer h3 {
+    width: 60%;
+    margin-left: 20%;
+    font-size: 25px;
+    padding-top: 6px;
+    color: #222222;
+    font-family: sfreg;
+}
+
+#shop {
+    margin-left: 45%;
+    margin-top: 35px;
+    padding: 10px 25px;
+    color: rgb(25, 86, 255);
+    font-size: 1.3rem;
+    border: 1px solid rgb(25, 86, 255);
+    border-radius: 200px;
+}
+
+#shop:hover {
+    background-color: rgb(25, 86, 255);
+    color: #fff;
+}
+
+/* iPhone 17 pro page */
+
+#iphone {
+    min-height: 80vh;
+    width: 100%;
+    background-image: url(./Screenshot\ 2025-10-07\ 221311.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+}
+
+#iphone h1,
+#iphone p {
+    text-align: center;
+}
+
+#iphone h1 {
+    font-size: 55px;
+    padding-top: 45px;
+}
+
+#iphone p {
+    font-size: 28px;
+    padding-top: 7px;
+}
+
+#iphone #buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 20px;
+    max-width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.button {
+    font-size: 16px;
+    border: 1px solid rgb(25, 86, 255);
+    padding: 10px 25px;
+    font-size: 1.3rem;
+    border-radius: 200px;
+}
+
+#buy {
+    background-color: transparent;
+    color: rgba(35, 93, 255, 0.897);
+}
+
+#learn {
+    background-color:rgba(35, 93, 255, 0.897);
+    color: #fff;
+}
+
+.similar:hover {
+    background-color: rgba(0, 68, 255, 0.932);
+}
+
+.same:hover {
+    background-color: rgba(35, 93, 255, 0.897);
+    color: #fff;
+}
+
+/* apple air */
+
+#air {
+    height: 80vh;
+    width: 100%;
+    margin-top: 20px;
+    background-image: url(./Screenshot\ 2025-10-08\ 212421.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#air h1 {
+    font-size: 60px;
+    padding-top: 45px;
+    text-align: center;
+    color: #101010f4;
+}
+
+#air p {
+    font-size: 30px;
+    margin-top: 8px;
+    text-align: center;
+}
+
+#air #butt {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+#l {
+    background-color: rgba(35, 93, 255, 0.897);
+    color: #fff;
+}
+
+#l:hover {
+    background-color: rgba(22, 83, 253, 0.897);
+}
+
+/* iPhone 17 and watch page */
+
+#parent {
+    height: 80vh;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+
+/* For left side */
+
+.child {
+    width: 49%;
+    margin-top: 15px;
+}
+
+#child1 {
+    background-image: url(./Screenshot\ 2025-10-08\ 225122.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#child1 h1,
+#child1 p {
+    text-align: center;
+}
+
+#child1 h1 {
+    margin-top: 49px;
+    font-size: 40px;
+}
+
+#child1 p {
+    margin-top: 3px;
+    font-size: 20px;
+}
+
+#child1 #button1 {
+    margin-left: 50%;
+    transform: translateX(-29%);
+    margin-top: 20px;
+}
+
+#button1 button {
+    font-size: 15px;
+    padding: 10px 20px;
+    margin-left: 10px;
+}
+
+/* For right side */
+
+#watch {
+    background-image: url(./Screenshot\ 2025-10-08\ 225159.png);
+    background-size: cover;
+    background-position: bottom;
+    background-repeat: no-repeat;
+}
+
+#watch h1,
+#watch p {
+    text-align: center;
+}
+
+#watch h1 {
+    margin-top: 49px;
+    font-size: 40px;
+}
+
+#watch p {
+    margin-top: 3px;
+    font-size: 20px;
+}
+
+#watch #button2 {
+    margin-left: 50%;
+    transform: translateX(-29%);
+    margin-top: 20px;
+}
+
+#button2 button {
+    font-size: 15px;
+    padding: 10px 20px;
+    margin-left: 10px;
+}
+
+/* Mid-parent */
+
+#mid-parent {
+    height: 80vh;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+
+.child {
+    width: 49%;
+    margin-top: 15px;
+}
+
+/* left side */
+
+#airpods {
+    background-image: url(./Screenshot\ 2025-10-08\ 234349.png);
+    background-size: cover;
+    background-position: bottom;
+    background-repeat: no-repeat;
+}
+
+#airpods h1,
+#airpods p {
+    text-align: center;
+}
+
+#airpods h1 {
+    margin-top: 49px;
+    font-size: 40px;
+}
+
+#airpods p {
+    margin-top: 7px;
+    font-size: 20px;
+    line-height: 23px;
+}
+
+#airpods #button3 {
+    margin-left: 50%;
+    transform: translateX(-29%);
+    margin-top: 20px;
+}
+
+#button3 button {
+    font-size: 15px;
+    padding: 10px 20px;
+    margin-left: 10px;
+}
+
+/* right side */
+
+#watchse3 {
+    background-image: url(./Screenshot\ 2025-10-08\ 234402.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#watchse3 h1,
+#watchse3 p {
+    text-align: center;
+}
+
+#watchse3 h1 {
+    margin-top: 49px;
+    font-size: 40px;
+}
+
+#watchse3 p {
+    margin-top: 7px;
+    font-size: 20px;
+    line-height: 23px;
+}
+
+#watchse3 #button4 {
+    margin-left: 50%;
+    transform: translateX(-29%);
+    margin-top: 20px;
+}
+
+#button4 button {
+    font-size: 15px;
+    padding: 10px 20px;
+    margin-left: 10px;
+}
+
+/* Down-parent */
+
+#down-parent {
+    height: 80vh;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+
+.child {
+    width: 49%;
+    margin-top: 15px;
+}
+
+/* left side */
+
+#macbook {
+    background-image: url(./Screenshot\ 2025-10-08\ 235637.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#macbook h1,
+#macbook p {
+    text-align: center;
+}
+
+#macbook h1 {
+    margin-top: 49px;
+    font-size: 40px;
+}
+
+#macbook p {
+    margin-top: 7px;
+    font-size: 20px;
+    line-height: 23px;
+}
+
+#macbook #button5 {
+    margin-left: 50%;
+    transform: translateX(-29%);
+    margin-top: 20px;
+}
+
+#button5 button {
+    font-size: 15px;
+    padding: 10px 20px;
+    margin-left: 10px;
+}
+
+/* right side */
+
+#tradein {
+    background-image: url(./Screenshot\ 2025-10-08\ 235649.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#tradein h1,
+#tradein p {
+    text-align: center;
+}
+
+#tradein h1 {
+    margin-top: 49px;
+    font-size: 40px;
+}
+
+#tradein p {
+    margin-top: 7px;
+    font-size: 20px;
+    line-height: 23px;
+}
+
+#tradein #button6 {
+    margin-left: 55%;
+    transform: translateX(-29%);
+    margin-top: 20px;
+}
+
+#button6 button {
+    font-size: 15px;
+    padding: 10px 20px;
+    margin-left: 10px;
+}
